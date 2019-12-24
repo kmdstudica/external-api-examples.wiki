@@ -6,7 +6,7 @@ Returns a paged list of educational programmes for given criteria.
 [[https://github.com/kmdstudica/external-api-examples/blob/master/docs/educationalprogrammes-diagram.png|alt=ER Diagram]]
 
 ## Subject courses
-Returns a paged list of educational programmes for given criteria.
+Returns a paged list of subject courses for given criteria.
 
 ### ER Diagram
 [[https://github.com/kmdstudica/external-api-examples/blob/master/docs/subjectcourses-diagram.png|alt=ER Diagram]]
