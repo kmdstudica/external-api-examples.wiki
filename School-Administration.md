@@ -25,3 +25,11 @@ Returns paged list of school hours plans for given institution number.
 * WholeInstitution = 0,
 * EducationGroup = 1,
 * NoAssociation = 2
+
+## School hour entry
+Returns paged list of school hour entry for given institution number.
+### ER Diagram
+[[https://github.com/kmdstudica/external-api-examples/blob/master/docs/schoolhourentry-diagram.png|alt=ER Diagram]]
+### School hour entry types
+* Break = 0,
+* Lecture = 1
